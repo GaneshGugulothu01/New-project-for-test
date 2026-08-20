@@ -4,7 +4,7 @@ AI-native workspace for a PSP: **one context layer** over tickets, alerts, merch
 
 This is the second Juspay-shaped project. **TrustSwitch** is the scoring engine (JusTrust). **ORBIT** is the Xyne Spaces idea — humans and agents in a single adaptive workspace.
 
-[![CI](https://github.com/GaneshGugulothu01/New-project-for-test/actions/workflows/ci.yml/badge.svg)](https://github.com/GaneshGugulothu01/New-project-for-test/actions)
+[![CI](https://github.com/GaneshGugulothu01/orbit/actions/workflows/ci.yml/badge.svg)](https://github.com/GaneshGugulothu01/orbit/actions)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 
 <p align="center">
@@ -35,8 +35,8 @@ Agents **cite graph nodes**. They do not invent merchants. They **propose**; a h
 ## 60-second demo
 
 ```powershell
-git clone https://github.com/GaneshGugulothu01/New-project-for-test.git
-cd New-project-for-test
+git clone https://github.com/GaneshGugulothu01/orbit.git
+cd orbit
 python -m venv .venv
 .\.venv\Scripts\activate
 pip install -e ".[dev]"
@@ -77,11 +77,9 @@ No LLM key required. The “agent” is a **deterministic tool loop**. That is a
 
 ---
 
-## Rename this GitHub repo (do this)
+## Form link
 
-The repo is still called `New-project-for-test`. On GitHub: **Settings → General → Repository name → `orbit`**.
-
-Then the link on your form should be `https://github.com/GaneshGugulothu01/orbit`.
+**https://github.com/GaneshGugulothu01/orbit**
 
 ---
 
