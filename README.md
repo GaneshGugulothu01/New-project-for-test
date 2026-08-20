@@ -32,6 +32,21 @@ Agents **cite graph nodes**. They do not invent merchants. They **propose**; a h
 
 ---
 
+## Live Streamlit demo
+
+```powershell
+python -m streamlit run streamlit_app.py --server.port 8502
+```
+
+Local: **http://127.0.0.1:8502**
+
+Public (Streamlit Cloud, one click after GitHub login):
+[Deploy ORBIT](https://share.streamlit.io/deploy?repository=GaneshGugulothu01/orbit&branch=main&mainModule=streamlit_app.py)
+
+Then the live link will be `https://<you-named-it>.streamlit.app` — put that on the resume as **Live Demo**.
+
+---
+
 ## 60-second demo
 
 ```powershell
