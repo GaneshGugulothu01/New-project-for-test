@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ORBIT · Org Brain for payment ops</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="mark">◎</div>
+      <div>
+        <h1>ORBIT <span>Org Brain</span></h1>
+        <p>AI-native payment operations · multi-agent · knowledge graph · human stays in the loop</p>
+      </div>
+    </div>
+    <form id="search">
+      <input name="q" placeholder="Search merchants, tickets, runbooks…" />
+      <button type="submit">Search</button>
+    </form>
+  </header>
+  <div id="hits" class="hits"></div>
+  <main>
+    <aside class="panel">
+      <h2>Incoming signals</h2>
+      <p class="hint">Each card is a real ops shape: ATO, gateway drop, recon break, UPI collect incident.</p>
+      <div id="signals" class="stack"></div>
+    </aside>
+    <section class="panel">
+      <h2>Agent briefing</h2>
+      <div id="brief">Click a signal. Investigator, Router and Recon propose. You decide.</div>
+    </section>
+    <aside class="panel">
+      <h2>Knowledge graph</h2>
+      <div id="graph" class="hint">Neighborhood of the live signal.</div>
+    </aside>
+  </main>
+  <footer>ORBIT is the Xyne Spaces idea applied to PSP operations — complementary to TrustSwitch (the JusTrust scoring engine).</footer>
+  <script src="app.js"></script>
+</body>
+</html>

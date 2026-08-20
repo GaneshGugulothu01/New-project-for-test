@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420">
+  <rect width="960" height="420" rx="16" fill="#070b12"/>
+  <text x="32" y="40" fill="#e8eef7" font-size="22" font-family="Segoe UI, sans-serif" font-weight="700">ORBIT · Org Brain</text>
+  <text x="32" y="64" fill="#8ea2bb" font-size="13" font-family="Segoe UI, sans-serif">Xyne-style workspace: one context layer for tickets, alerts, merchants, runbooks, agents</text>
+  <rect x="32" y="90" width="200" height="88" rx="12" fill="#101826" stroke="#2a3b55"/>
+  <text x="48" y="122" fill="#6ea8fe" font-size="14">Signals</text>
+  <text x="48" y="148" fill="#8ea2bb" font-size="12">ATO · outage · recon · UPI</text>
+  <rect x="252" y="90" width="456" height="88" rx="12" fill="#101826" stroke="#2a3b55"/>
+  <text x="268" y="122" fill="#3ddc97" font-size="14">Orchestrator</text>
+  <text x="268" y="148" fill="#8ea2bb" font-size="12">queue ’ Investigator + Router + Recon  ’ one briefing</text>
+  <rect x="728" y="90" width="200" height="88" rx="12" fill="#101826" stroke="#2a3b55"/>
+  <text x="744" y="122" fill="#f5c518" font-size="14">Operator</text>
+  <text x="744" y="148" fill="#8ea2bb" font-size="12">human stays in the loop</text>
+  <rect x="32" y="200" width="896" height="180" rx="12" fill="#101826" stroke="#2a3b55"/>
+  <text x="48" y="232" fill="#8ea2bb" font-size="12">KNOWLEDGE GRAPH</text>
+  <text x="48" y="268" fill="#e8eef7" font-size="14">Merchant  Ticket  Alert  Gateway  Runbook  Agent</text>
+  <text x="48" y="300" fill="#8ea2bb" font-size="13">Citations are graph nodes, not hallucinated paragraphs. Agents propose actions. They never capture funds.</text>
+  <text x="48" y="336" fill="#3ddc97" font-size="13">Pairs with TrustSwitch (JusTrust scoring). ORBIT is the Xyne Spaces layer: search, act, brief.</text>
+</svg>
